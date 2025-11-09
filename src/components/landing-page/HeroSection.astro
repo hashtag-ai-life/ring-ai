@@ -48,7 +48,7 @@ const doodleEmoji =
           {doodle ? (
             <>
               <h1
-                class="mb-4 text-5xl font-bold tracking-tight text-white sm:text-7xl"
+                class="mb-4 text-5xl font-bold tracking-tight text-white sm:text-7xl break-words"
               >
                 <span
                   class="relative inline-block text-primary text-glow animate-pulse"
@@ -57,29 +57,29 @@ const doodleEmoji =
                 </span>&nbsp;{doodle.title}
               </h1>
 
-              <p class="mx-auto max-w-3xl text-xl text-white leading-relaxed">
+              <p class="mx-auto max-w-3xl text-xl text-white leading-relaxed break-words">
                 {doodle.description}
               </p>
             </>
           ) : (
             <>
               <h1
-                class="mb-4 text-5xl font-bold tracking-tight text-white sm:text-7xl"
+                class="mb-4 text-5xl font-bold tracking-tight text-white sm:text-7xl break-words"
               >
                 <span
                   class="relative inline-block text-primary text-glow animate-pulse"
                 >
-                  Mona
-                </span>{" "}— Learn from What We Build
+                  Ring AI
+                </span>{" "}— Performance Enhancement for the Future
               </h1>
 
-              <p class="mx-auto max-w-3xl text-xl text-white leading-relaxed">
-                Practical
-                <span class="text-nebula"> insights</span>,{" "}
-                <span class="text-solar">concise notes</span>{" "}
+              <p class="mx-auto max-w-3xl text-xl text-white leading-relaxed break-words">
+                Revolutionary
+                <span class="text-nebula"> biometric insights</span>,{" "}
+                <span class="text-solar">AI-powered optimization</span>{" "}
                 and{" "}
-                <span class="text-cosmic"> hands-on guides </span>
-                — created by developers, for developers.
+                <span class="text-cosmic"> continuous enhancement </span>
+                — the first male enhancement wearable built from the ground up for AI agents.
               </p>
             </>
           )}
@@ -135,9 +135,9 @@ const doodleEmoji =
     };
 
     if (heroContent) {
-      const { chars } = text.split(heroContent, {
-        words: false,
-        chars: true,
+      const { words } = text.split(heroContent, {
+        words: true,
+        chars: false,
       });
 
       const headlineTimeline = createTimeline({
@@ -147,12 +147,12 @@ const doodleEmoji =
 
       headlineTimeline
         .add(
-          chars,
+          words,
           {
             y: [($el) => (+$el.dataset.line % 2 ? "100%" : "-200%"), "0%"],
             opacity: [0, 1],
           },
-          stagger(10, { from: "random" })
+          stagger(30, { from: "random" })
         )
         .init()
         .then(revealButton);

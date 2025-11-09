@@ -45,10 +45,10 @@ export interface SlideTheme {
   overlayColor: string;
 }
 
-export const SITE_TITLE = "MONA";
-export const SITE_DESCRIPTION = "Mona — Learn from What We Build";
+export const SITE_TITLE = "Ring AI";
+export const SITE_DESCRIPTION = "Ring AI — Performance Enhancement Built for AI Agents";
 
-export const PROD_URL = "https://www.mymona.xyz";
+export const PROD_URL = "https://www.ring-ai.xyz";
 
 export const isProdEnv = () => {
   if (import.meta.env?.PROD || import.meta.env?.MODE === "production") {
@@ -81,32 +81,32 @@ export interface MenuItem {
 export const MENU_ITEMS: MenuItem[] = [
   {
     id: "blogs",
-    label: "Articles",
+    label: "Research",
     href: "/blogs",
-    title: "Articles",
+    title: "Research",
     description:
-      "Practical guides, in-depth technical pieces, and lessons from real projects.",
+      "Breakthrough insights on biometric optimization, relationship enhancement, and performance maximization.",
   },
   {
     id: "cards",
-    label: "Cards",
+    label: "Insights",
     href: "/cards",
-    title: "Cards",
-    description: "Developer-Gathered, AI-Crafted, Human-Checked.",
+    title: "Insights",
+    description: "Agent-Powered, Biometric-Validated, Performance-Optimized.",
   },
   {
     id: "slides",
-    label: "Slides",
+    label: "Data",
     href: "/slides",
-    title: "Slides",
-    description: "Interactive presentations crafted for developers.",
+    title: "Data",
+    description: "Interactive visualizations of our revolutionary findings.",
   },
   {
     id: "open-source",
     label: "GitHub",
-    href: "https://github.com/monakit/monakit",
+    href: "https://github.com/ring-ai/ring-ai",
     title: "GitHub",
-    description: "Explore our open-source projects.",
+    description: "Explore the future of human enhancement.",
   },
 ];
 

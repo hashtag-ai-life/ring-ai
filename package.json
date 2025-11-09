@@ -2,6 +2,7 @@
   "name": "ring-ai",
   "type": "module",
   "version": "0.1.5",
+  "description": "The world's first wearable performance enhancement system built from the ground up for AI agents",
   "files": [
     "src",
     "astro.config.mjs",

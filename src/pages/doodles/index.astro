@@ -11,20 +11,20 @@ const doodles = (await getCollection("doodles"))
     ...entry.data,
   }));
 
-const pageTitle = `Doodles | ${SITE_TITLE}`;
+const pageTitle = `System Updates | ${SITE_TITLE}`;
 const pageDescription =
-  " A running log of Mona releases, experiments, and announcements.";
+  "Real-time announcements of Ring AI algorithmic improvements, agent enhancements, and breakthrough discoveries.";
 ---
 
 <MainLayout title={pageTitle} description={pageDescription}>
   <section class="mx-auto flex max-w-4xl flex-col gap-10 py-10">
     <header class="space-y-4">
-      <h1 class="text-3xl font-bold text-white md:text-4xl">Mona Pulse</h1>
+      <h1 class="text-3xl font-bold text-white md:text-4xl">Ring AI System Updates</h1>
     </header>
 
     {
       doodles.length === 0 ? (
-        <p class="text-white/70">No doodles yet. Check back soon.</p>
+        <p class="text-white/70">No system updates yet. Check back soon for the latest enhancements.</p>
       ) : (
         <ol class="relative border-l pl-8">
           {
